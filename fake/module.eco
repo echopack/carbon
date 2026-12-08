@@ -12,6 +12,6 @@
 #[epm::description: "a fake driver for testing carbon apps without a database"]
 
 #[depends: ".."]
-#[requires: "echopack/hydrahon" { version: "^0.1", source: git "https://github.com/echopack/hydrahon" }]
+#[requires: "echopack/hydrahon" { version: "^0.1" }]
 
 #[sources: "src/*.eco"]

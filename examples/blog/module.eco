@@ -9,9 +9,9 @@
 #[version: "0.1.0"]
 
 #[depends: "../.."]
-#[requires: "echopack/hydrahon" { version: "^0.1", source: git "https://github.com/echopack/hydrahon" }]
-#[requires: "echopack/calendar" { version: "^0.1", source: git "https://github.com/echopack/calendar" }]
-#[requires: "echolang/libjson" { version: "^0.3", source: git "https://github.com/echolang/libjson" }]
+#[requires: "echopack/hydrahon" { version: "^0.1" }]
+#[requires: "echopack/calendar" { version: "^0.1" }]
+#[requires: "echolang/libjson" { version: "^0.3" }]
 
 #[sources: "src/**/*.eco"]
 

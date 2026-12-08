@@ -11,8 +11,8 @@
 
 #[depends: ".."]
 #[depends: "../../../drivers/mysql"]
-#[requires: "echopack/hydrahon" { version: "^0.1", source: git "https://github.com/echopack/hydrahon" }]
-#[requires: "echolang/libmysql" { version: "^0.1.2", source: git "https://github.com/echolang/libmysql" }]
+#[requires: "echopack/hydrahon" { version: "^0.1" }]
+#[requires: "echolang/libmysql" { version: "^0.1.2" }]
 
 #[sources: "main.eco"]
 

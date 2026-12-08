@@ -1,15 +1,72 @@
 {
-  "lockVersion": 2,
+  "lockVersion": 3,
   "packages": [
+    {
+      "name": "echolang/libjson",
+      "version": "0.3.0",
+      "source": {
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
+      },
+      "rev": "5d646d796c5ba5c60670231d80ec0f151a7598c6",
+      "sha256": "91bdc6d0a553efc11e46ff1dee29916367679ebb5f3d425b7e317ccf7407ff31",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libjson/0.3.0",
+        "sha256": "5b09e6f567c0060cad9bc105dc5f3504f46da6245d0275b6bfefa946f80240df",
+        "path": ""
+      },
+      "requires": []
+    },
+    {
+      "name": "echopack/calendar",
+      "version": "0.1.2",
+      "source": {
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
+      },
+      "rev": "b2ef806e2572fc3f363392fdb9e8cb81dc9bdc62",
+      "sha256": "f4cceef46e395e35d00e90a453dd244cc75529f2daff5643381751725ae81d18",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echopack/calendar/0.1.2",
+        "sha256": "8e4946be691ca3152de6de45d0f970c263b1bb6ec87a7dd8df675c5e30f469f7",
+        "path": ""
+      },
+      "requires": []
+    },
+    {
+      "name": "echopack/hydrahon",
+      "version": "0.1.4",
+      "source": {
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
+      },
+      "rev": "f34df4c2dc7869394374118a8533f6fe381fd23a",
+      "sha256": "0286a7f8e7714702ac5ef55dc124b1f3dc779210d2b2093586ed07b736f2d7f6",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echopack/hydrahon/0.1.4",
+        "sha256": "7411b68457e6d4260a99b9bc2d89e2689645fcf3ac69d42d4ca074f32d6357fc",
+        "path": ""
+      },
+      "requires": []
+    },
     {
       "name": "echolang/libmysql",
       "version": "0.1.2",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libmysql"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "7b1df3334ec1e991460ebb643e9d75a66d7008ab",
       "sha256": "e292e4ea6bebea8bad5b236842b4319c8fe51d4d64c367a870afc0f1e6c4cefd",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libmysql/0.1.2",
+        "sha256": "f2983b6bfcc23460b90a9c479a4acad2260293261df19e9098a5be570c5832f9",
+        "path": ""
+      },
       "requires": [
         "echolang/libtcp",
         "echolang/libcrypto"
@@ -35,39 +92,6 @@
       },
       "rev": "f8449f7048514fc6cd1287db1353b3437e6f62b2",
       "sha256": "6ce318e853ee8fd05d36820383e6f737ccb07adba0ae6f1c35d7c0b15140e558",
-      "requires": []
-    },
-    {
-      "name": "echopack/hydrahon",
-      "version": "0.1.3",
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/echopack/hydrahon"
-      },
-      "rev": "7545cb2b9d0a56704cc6ae7d17cdc2c29df6b14b",
-      "sha256": "f35dfa2d0b3da2e5973aeb8c5f44dc317da95dcaa07697a71f621295196d3319",
-      "requires": []
-    },
-    {
-      "name": "echopack/calendar",
-      "version": "0.1.2",
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/echopack/calendar"
-      },
-      "rev": "b2ef806e2572fc3f363392fdb9e8cb81dc9bdc62",
-      "sha256": "f4cceef46e395e35d00e90a453dd244cc75529f2daff5643381751725ae81d18",
-      "requires": []
-    },
-    {
-      "name": "echolang/libjson",
-      "version": "0.3.0",
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libjson"
-      },
-      "rev": "5d646d796c5ba5c60670231d80ec0f151a7598c6",
-      "sha256": "91bdc6d0a553efc11e46ff1dee29916367679ebb5f3d425b7e317ccf7407ff31",
       "requires": []
     }
   ]

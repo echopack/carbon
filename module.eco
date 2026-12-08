@@ -31,9 +31,9 @@
 #[epm::license: "MIT"]
 #[epm::description: "an active record library for echo on top of hydrahon"]
 
-#[requires: "echopack/hydrahon" { version: "^0.1", source: git "https://github.com/echopack/hydrahon" }]
-#[requires: "echopack/calendar" { version: "^0.1", source: git "https://github.com/echopack/calendar" }]
-#[requires: "echolang/libjson" { version: "^0.3", source: git "https://github.com/echolang/libjson" }]
+#[requires: "echopack/hydrahon" { version: "^0.1" }]
+#[requires: "echopack/calendar" { version: "^0.1" }]
+#[requires: "echolang/libjson" { version: "^0.3" }]
 
 #[sources: "src/**/*.eco"]
 

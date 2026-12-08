@@ -1,48 +1,72 @@
 {
-  "lockVersion": 2,
+  "lockVersion": 3,
   "packages": [
     {
       "name": "echolang/libjson",
       "version": "0.3.0",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libjson"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "5d646d796c5ba5c60670231d80ec0f151a7598c6",
       "sha256": "91bdc6d0a553efc11e46ff1dee29916367679ebb5f3d425b7e317ccf7407ff31",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libjson/0.3.0",
+        "sha256": "5b09e6f567c0060cad9bc105dc5f3504f46da6245d0275b6bfefa946f80240df",
+        "path": ""
+      },
       "requires": []
     },
     {
       "name": "echopack/calendar",
       "version": "0.1.2",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echopack/calendar"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "b2ef806e2572fc3f363392fdb9e8cb81dc9bdc62",
       "sha256": "f4cceef46e395e35d00e90a453dd244cc75529f2daff5643381751725ae81d18",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echopack/calendar/0.1.2",
+        "sha256": "8e4946be691ca3152de6de45d0f970c263b1bb6ec87a7dd8df675c5e30f469f7",
+        "path": ""
+      },
       "requires": []
     },
     {
       "name": "echopack/hydrahon",
       "version": "0.1.4",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echopack/hydrahon"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "f34df4c2dc7869394374118a8533f6fe381fd23a",
       "sha256": "0286a7f8e7714702ac5ef55dc124b1f3dc779210d2b2093586ed07b736f2d7f6",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echopack/hydrahon/0.1.4",
+        "sha256": "7411b68457e6d4260a99b9bc2d89e2689645fcf3ac69d42d4ca074f32d6357fc",
+        "path": ""
+      },
       "requires": []
     },
     {
       "name": "echolang/libsqlite",
       "version": "0.1.1",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libsqlite"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "6cd0c63fd6a99101368f19dba31897fdbd9c1df3",
       "sha256": "5ff297e9264f2acb1c36fd2efb169bfd53facd75bb6d7e09d141e1d783b9f270",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libsqlite/0.1.1",
+        "sha256": "7e2a6bdc9f287e43cccb517c8e9ce443132a33a7fffb9504fc42f2775a663f5b",
+        "path": ""
+      },
       "requires": []
     }
   ]
