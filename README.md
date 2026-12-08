@@ -11,16 +11,16 @@ echoc test
 
 ## Install
 
-carbon, and a driver as a package inside it. epm vendors the repo once, at one release, so the
-two always match:
+carbon, and a driver as a package of its own. Both come from [pack](https://pack.echoc.dev) and
+release together under one version, so give them the same range:
 
 ```echo
-#[requires: "echopack/carbon" { version: "^0.1.3", source: git "https://github.com/echopack/carbon" }]
-#[requires: "echopack/carbon/drivers/mysql" { version: "^0.1.3", source: git "https://github.com/echopack/carbon" }]
-// or, for PostgreSQL, which arrived in 0.1.4
-#[requires: "echopack/carbon/drivers/pgsql" { version: "^0.1.4", source: git "https://github.com/echopack/carbon" }]
+#[requires: "echopack/carbon" { version: "^0.2" }]
+#[requires: "echopack/carbon/drivers/mysql" { version: "^0.2" }]
+// or PostgreSQL
+#[requires: "echopack/carbon/drivers/pgsql" { version: "^0.2" }]
 // or SQLite, with carbon::ddl::Sqlite() as the grammar
-#[requires: "echopack/carbon/drivers/sqlite" { version: "^0.2", source: git "https://github.com/echopack/carbon" }]
+#[requires: "echopack/carbon/drivers/sqlite" { version: "^0.2" }]
 ```
 
 Then `epm install`. carbongen comes along: `epm run carbongen`.
