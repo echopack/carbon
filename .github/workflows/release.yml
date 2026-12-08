@@ -40,3 +40,5 @@ jobs:
         with:
           token: ${{ secrets.PACK_TOKEN }}
           tag: ${{ needs.release.outputs.tag-name || inputs.tag }}
+          # no workspace names them, so every package of the repository is listed here
+          only: . drivers/mysql drivers/pgsql drivers/sqlite fake examples/blog
